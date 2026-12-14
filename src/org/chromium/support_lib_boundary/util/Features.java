@@ -595,4 +595,12 @@ public class Features {
 
     // Page.getCanonicalUrl
     public static final String PAGE_GET_CANONICAL_URL = "PAGE_GET_CANONICAL_URL";
+
+    // WebStorageCompat.deleteBrowsingData(WebStorage, DeleteBrowsingDataOptions, ...)
+    // WebStorageCompat.getBrowsingDataSites
+    public static final String WEB_STORAGE_SELECTIVE_BROWSING_DATA_CLEARING =
+            "WEB_STORAGE_SELECTIVE_BROWSING_DATA_CLEARING";
+
+    // WebViewCompat.setInset
+    public static final String INSET_V1 = "INSET_V1";
 }
