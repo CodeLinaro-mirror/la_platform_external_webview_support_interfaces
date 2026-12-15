@@ -7,14 +7,14 @@ third_party {
   identifier {
     type: "Git"
     value: "https://chromium.googlesource.com/chromium/src"
-    version: "8afa36e40668b0c2c3ac9b6f383fd6de07aa3604"
+    version: "6702dfe0b696d83b8b75b3672c3d74b3c55855be"
     primary_source: true
   }
-  version: "8afa36e40668b0c2c3ac9b6f383fd6de07aa3604"
+  version: "6702dfe0b696d83b8b75b3672c3d74b3c55855be"
   last_upgrade_date {
     year: 2026
     month: 12
-    day: 14
+    day: 15
   }
   license_type: NOTICE
 }
