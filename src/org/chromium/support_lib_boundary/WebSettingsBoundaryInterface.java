@@ -186,4 +186,12 @@ public interface WebSettingsBoundaryInterface {
     void setDownloadFaviconsEnabled(boolean enabled);
 
     boolean getDownloadFaviconsEnabled();
+
+    void setWebGraphicsEnabled(boolean enabled);
+
+    boolean isWebGraphicsEnabled();
+
+    void setWebSearchHandledByApp(boolean enabled);
+
+    boolean isWebSearchHandledByApp();
 }
